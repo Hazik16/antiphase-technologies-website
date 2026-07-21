@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; media-src 'self'; connect-src 'self' https://formspree.io;">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Talk to Antiphase | An AI assistant that answers questions about Antiphase Technologies' services, capabilities, and expertise. Coming soon.">
+  <meta name="theme-color" content="#080808">
+
+  <title>Talk to Antiphase | AI Assistant (Coming Soon)</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/global.css?v=2">
+  <link rel="stylesheet" href="css/components.css?v=2">
+  <link rel="stylesheet" href="css/ai.css">
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════
+       NAVIGATION
+  ═══════════════════════════════════════ -->
+  <nav class="nav is-scrolled" id="main-nav" role="navigation" aria-label="Main navigation">
+    <div class="nav__inner">
+
+      <a href="index.html" class="nav__logo" aria-label="Antiphase Technologies Home">
+        <div class="nav__logo-menu-icon" aria-hidden="true">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+        <img src="media/logo.PNG" alt="Antiphase Technologies">
+      </a>
+
+
+
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="nav__mobile-menu" id="mobile-menu" aria-hidden="true" role="dialog" aria-label="Mobile navigation">
+    <ul class="nav__mobile-links" role="list">
+      <li><a href="index.html" class="nav__mobile-link">Home</a></li>
+      <li><a href="studio.html" class="nav__mobile-link">Studio</a></li>
+      <li><a href="feedback.html" class="nav__mobile-link">Feedback</a></li>
+      <li><a href="index.html#contact" class="nav__mobile-link">Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- Floating CTA -->
+  <a href="ai.html" class="floating-cta">
+    Talk to Antiphase AI <span aria-hidden="true">→</span>
+  </a>
+
+
+  <main class="ai-page">
+
+    <!-- ═══════════════════════════════════════
+         AI HERO
+    ═══════════════════════════════════════ -->
+    <section class="ai-hero" aria-labelledby="ai-hero-heading">
+      <div class="container ai-hero__inner">
+        <div class="ai-hero__content">
+
+          <!-- Animated Avatar -->
+          <div class="ai-avatar reveal" aria-hidden="true">
+            <svg class="ai-avatar__icon" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="18" cy="18" r="10" stroke="currentColor" stroke-width="1.5"/>
+              <circle cx="18" cy="18" r="4" fill="currentColor" opacity="0.4"/>
+              <line x1="18" y1="4" x2="18" y2="8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+              <line x1="18" y1="28" x2="18" y2="32" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+              <line x1="4" y1="18" x2="8" y2="18" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+              <line x1="28" y1="18" x2="32" y2="18" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+          </div>
+
+          <!-- Status Badge -->
+          <div class="ai-status-badge reveal reveal--delay-1" role="status" aria-label="Feature status: In development">
+            <span class="ai-status-badge__dot" aria-hidden="true"></span>
+            In Development
+          </div>
+
+          <h1 class="ai-hero__headline reveal reveal--delay-2" id="ai-hero-heading">
+            Talk to <em>Antiphase</em>
+          </h1>
+
+          <p class="ai-hero__subtext reveal reveal--delay-3">
+            We're building an AI assistant that answers questions about our services, expertise, and how we work, available directly from this page. In the meantime, reach out through our feedback form.
+          </p>
+
+          <!-- Mock Chat Preview -->
+          <div class="ai-preview reveal reveal--delay-4" aria-hidden="true" role="presentation">
+            <div class="ai-preview__header">
+              <div class="ai-preview__dots">
+                <span class="ai-preview__dot"></span>
+                <span class="ai-preview__dot"></span>
+                <span class="ai-preview__dot"></span>
+              </div>
+              <span class="ai-preview__title-bar">Antiphase AI · Preview</span>
+              <div style="width:42px"></div>
+            </div>
+            <div class="ai-preview__body" id="ai-chat-body">
+              <div class="ai-bubble ai-bubble--user">What services does Antiphase offer?</div>
+              <div class="ai-bubble ai-bubble--ai">Antiphase Technologies offers custom AI software, web and mobile applications, business automation systems, and digital infrastructure, as well as brand and creative services through Antiphase Studios.</div>
+            </div>
+            <div class="ai-preview__input">
+              <input
+                class="ai-preview__input-field"
+                type="text"
+                placeholder="Ask anything about Antiphase…"
+                disabled
+                aria-label="Chat input (disabled, feature coming soon)"
+                tabindex="-1"
+              >
+              <button class="ai-preview__send-btn" disabled aria-label="Send (disabled)" tabindex="-1">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <path d="M22 2L11 13M22 2L15 22 11 13M11 13L2 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </button>
+            </div>
+          </div>
+
+          <!-- CTA -->
+          <div class="ai-hero__actions reveal reveal--delay-5">
+            <a href="feedback.html" class="btn btn--primary btn--lg" id="ai-contact-btn">Get in Touch</a>
+            <a href="index.html" class="btn btn--ghost btn--lg" id="ai-home-btn">Back to Home</a>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+         WHAT IT WILL DO
+    ═══════════════════════════════════════ -->
+    <section class="ai-capabilities section" aria-labelledby="ai-capabilities-heading">
+      <div class="container">
+
+        <div class="section-header section-header--centered reveal">
+          <span class="section-label">Planned Capabilities</span>
+          <h2 id="ai-capabilities-heading">What the AI Assistant Will Do</h2>
+          <p>A preview of what you'll be able to ask when the feature goes live.</p>
+        </div>
+
+        <div class="ai-capabilities__grid">
+
+          <div class="ai-capability-card reveal reveal--delay-1">
+            <div class="ai-capability-card__icon" aria-hidden="true">⬡</div>
+            <h3 class="ai-capability-card__title">Services &amp; Expertise</h3>
+            <p class="ai-capability-card__body">Ask about our technology services, what we build, how we approach projects, and what industries we work with.</p>
+          </div>
+
+          <div class="ai-capability-card reveal reveal--delay-2">
+            <div class="ai-capability-card__icon" aria-hidden="true">◈</div>
+            <h3 class="ai-capability-card__title">Antiphase Studios</h3>
+            <p class="ai-capability-card__body">Get details on our creative division: AI visual production, brand strategy, social media management, and commercial media.</p>
+          </div>
+
+          <div class="ai-capability-card reveal reveal--delay-3">
+            <div class="ai-capability-card__icon" aria-hidden="true">◎</div>
+            <h3 class="ai-capability-card__title">Project Enquiries</h3>
+            <p class="ai-capability-card__body">Describe your needs and receive guidance on which Antiphase services are most relevant to your business goals.</p>
+          </div>
+
+          <div class="ai-capability-card reveal reveal--delay-4">
+            <div class="ai-capability-card__icon" aria-hidden="true">⚙</div>
+            <h3 class="ai-capability-card__title">Retrieval-Augmented Generation (RAG)</h3>
+            <p class="ai-capability-card__body">Discover how we build custom RAG pipelines to securely connect your enterprise data to state-of-the-art Large Language Models.</p>
+          </div>
+
+          <div class="ai-capability-card reveal reveal--delay-5">
+            <div class="ai-capability-card__icon" aria-hidden="true">◱</div>
+            <h3 class="ai-capability-card__title">AI Autonomous Agents</h3>
+            <p class="ai-capability-card__body">Learn about our autonomous agent swarms capable of executing multi-step business workflows and intelligent processes.</p>
+          </div>
+
+          <div class="ai-capability-card reveal reveal--delay-6">
+            <div class="ai-capability-card__icon" aria-hidden="true">▤</div>
+            <h3 class="ai-capability-card__title">Predictive &amp; Generative AI</h3>
+            <p class="ai-capability-card__body">Explore our capabilities in predictive analytics, computer vision, and multi-modal generative AI solutions tailored for scale.</p>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- ═══════════════════════════════════════
+       FOOTER
+  ═══════════════════════════════════════ -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__inner">
+
+        <div class="footer__top">
+          <div class="footer__brand">
+            <img src="media/logo.PNG" alt="Antiphase Technologies">
+            <p class="footer__tagline">Engineering intelligence. Building what's next.</p>
+          </div>
+
+          <nav aria-label="Footer navigation">
+            <ul class="footer__links" role="list">
+              <li><a href="index.html" class="footer__link">Home</a></li>
+              <li><a href="studio.html" class="footer__link">Studio</a></li>
+              <li><a href="feedback.html" class="footer__link">Feedback</a></li>
+              <li><a href="contact.html" class="footer__link">Contact</a></li>
+              <li><a href="ai.html" class="footer__link">AI Assistant</a></li>
+            </ul>
+          </nav>
+        </div>
+
+        <div class="footer__bottom">
+          <p class="footer__copyright">© 2025 Antiphase Technologies. All rights reserved.</p>
+          <p class="footer__legal">Precision-built software for modern business.</p>
+        </div>
+
+      </div>
+    </div>
+  </footer>
+
+
+  <!-- Scripts -->
+  <script src="js/nav.js" defer></script>
+  <script src="js/animations.js" defer></script>
+  <script src="js/ai.js" defer></script>
+
+</body>
+</html>

@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; media-src 'self'; connect-src 'self' https://formspree.io;">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Antiphase Technologies | Custom AI-powered software, intelligent automation systems, and digital infrastructure for modern businesses ready to scale.">
+  <meta name="theme-color" content="#000000">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Antiphase Technologies | Engineering Intelligence">
+  <meta property="og:description" content="Custom AI software, automation systems, and digital infrastructure for the modern enterprise.">
+  <meta property="og:type" content="website">
+
+  <title>Antiphase Technologies | Engineering Intelligence</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/global.css?v=2">
+  <link rel="stylesheet" href="css/components.css?v=2">
+  <link rel="stylesheet" href="css/home.css">
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════
+       NAVIGATION
+  ═══════════════════════════════════════ -->
+  <nav class="nav" id="main-nav" role="navigation" aria-label="Main navigation">
+    <div class="nav__inner">
+
+      <a href="index.html" class="nav__logo" aria-label="Antiphase Technologies Home">
+        <div class="nav__logo-menu-icon" aria-hidden="true">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+        <img src="media/logo.PNG" alt="Antiphase Technologies">
+      </a>
+
+
+
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="nav__mobile-menu" id="mobile-menu" aria-hidden="true" role="dialog" aria-label="Mobile navigation">
+    <ul class="nav__mobile-links" role="list">
+      <li><a href="index.html" class="nav__mobile-link is-active">Home</a></li>
+      <li><a href="studio.html" class="nav__mobile-link">Studio</a></li>
+      <li><a href="feedback.html" class="nav__mobile-link">Feedback</a></li>
+      <li><a href="contact.html" class="nav__mobile-link">Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- Floating CTA -->
+  <a href="ai.html" class="floating-cta">
+    Talk to Antiphase AI <span aria-hidden="true">→</span>
+  </a>
+
+
+  <main>
+
+    <!-- ═══════════════════════════════════════
+         HERO — Full viewport video background
+    ═══════════════════════════════════════ -->
+    <section class="hero" aria-label="Introduction">
+
+      <!-- Video Background -->
+      <div class="hero__video-wrapper" aria-hidden="true">
+        <video
+          class="hero__video"
+          autoplay
+          muted
+          loop
+          playsinline
+          preload="metadata"
+          aria-hidden="true"
+        >
+          <source src="media/background.mp4" type="video/mp4">
+        </video>
+        <div class="hero__overlay"></div>
+        <div class="hero__noise"></div>
+      </div>
+
+      <div class="hero__content container">
+        <span class="hero__label">AI · Software · Automation</span>
+
+        <h1 class="hero__headline">
+          Engineering <em>Intelligence.</em>
+        </h1>
+
+        <p class="hero__subtext">
+          AI software, automation &amp; digital infrastructure for modern business.
+        </p>
+
+        <div class="hero__actions">
+          <a href="#services" class="btn btn--primary btn--lg" id="hero-explore-btn">Explore Services</a>
+          <a href="studio.html" class="btn btn--ghost btn--lg" id="hero-studio-btn">Visit the Studio →</a>
+        </div>
+      </div>
+
+      <div class="hero__scroll" aria-hidden="true">
+        <span class="hero__scroll-text">Scroll</span>
+        <div class="hero__scroll-line"></div>
+      </div>
+
+    </section>
+
+
+    <!-- ═══════════════════════════════════════
+         SERVICES — What We Build
+    ═══════════════════════════════════════ -->
+    <section class="services section" id="services" aria-labelledby="services-heading">
+      <div class="container">
+
+        <div class="section-header reveal">
+          <span class="section-label">What We Build</span>
+          <h2 id="services-heading">Precision Software for<br>the Modern Enterprise</h2>
+        </div>
+
+        <div class="services__grid">
+
+          <!-- Card 1 -->
+          <article class="service-card glow-card reveal reveal--delay-1" id="service-ai-software">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="6" y="6" width="28" height="28" rx="6" stroke="currentColor" stroke-width="1.5"/>
+                <circle cx="20" cy="20" r="5" stroke="currentColor" stroke-width="1.5"/>
+                <line x1="20" y1="6" x2="20" y2="15" stroke="currentColor" stroke-width="1.5"/>
+                <line x1="20" y1="25" x2="20" y2="34" stroke="currentColor" stroke-width="1.5"/>
+                <line x1="6" y1="20" x2="15" y2="20" stroke="currentColor" stroke-width="1.5"/>
+                <line x1="25" y1="20" x2="34" y2="20" stroke="currentColor" stroke-width="1.5"/>
+              </svg>
+            </div>
+            <h3 class="service-card__title">Custom AI &amp; RAG Systems</h3>
+            <p class="service-card__body">From intelligent automation and Retrieval-Augmented Generation (RAG) pipelines to custom autonomous agents, we build AI systems engineered to your operations.</p>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="service-card glow-card reveal reveal--delay-2" id="service-web-mobile">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="4" y="8" width="24" height="18" rx="3" stroke="currentColor" stroke-width="1.5"/>
+                <line x1="4" y1="22" x2="28" y2="22" stroke="currentColor" stroke-width="1.5"/>
+                <line x1="16" y1="26" x2="16" y2="30" stroke="currentColor" stroke-width="1.5"/>
+                <line x1="10" y1="30" x2="22" y2="30" stroke="currentColor" stroke-width="1.5"/>
+                <rect x="28" y="12" width="9" height="16" rx="2" stroke="currentColor" stroke-width="1.5"/>
+                <line x1="30" y1="25" x2="35" y2="25" stroke="currentColor" stroke-width="1"/>
+              </svg>
+            </div>
+            <h3 class="service-card__title">Custom Websites &amp; Mobile Apps</h3>
+            <p class="service-card__body">Production-quality custom websites, web platforms, and mobile applications (iOS and Android) designed for performance, accessibility, and long-term scale.</p>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="service-card glow-card reveal reveal--delay-3" id="service-automation">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="20" cy="20" r="7" stroke="currentColor" stroke-width="1.5"/>
+                <path d="M20 4v5M20 31v5M4 20h5M31 20h5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                <path d="M8.34 8.34l3.54 3.54M28.12 28.12l3.54 3.54M31.66 8.34l-3.54 3.54M11.88 28.12l-3.54 3.54" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3 class="service-card__title">Business Automation</h3>
+            <p class="service-card__body">Systematic digital workflows that eliminate operational inefficiency, reduce manual overhead, and accelerate your core business processes.</p>
+          </article>
+
+          <!-- Card 4 -->
+          <article class="service-card glow-card reveal reveal--delay-4" id="service-infrastructure">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="5" y="5" width="10" height="10" rx="2" stroke="currentColor" stroke-width="1.5"/>
+                <rect x="25" y="5" width="10" height="10" rx="2" stroke="currentColor" stroke-width="1.5"/>
+                <rect x="5" y="25" width="10" height="10" rx="2" stroke="currentColor" stroke-width="1.5"/>
+                <rect x="25" y="25" width="10" height="10" rx="2" stroke="currentColor" stroke-width="1.5"/>
+                <line x1="15" y1="10" x2="25" y2="10" stroke="currentColor" stroke-width="1.5"/>
+                <line x1="15" y1="30" x2="25" y2="30" stroke="currentColor" stroke-width="1.5"/>
+                <line x1="10" y1="15" x2="10" y2="25" stroke="currentColor" stroke-width="1.5"/>
+                <line x1="30" y1="15" x2="30" y2="25" stroke="currentColor" stroke-width="1.5"/>
+              </svg>
+            </div>
+            <h3 class="service-card__title">Digital Infrastructure</h3>
+            <p class="service-card__body">QR-based digital ecosystems, POS and payment integrations, booking systems, and customer interaction platforms built for reliability.</p>
+          </article>
+
+          <!-- Card 5 -->
+          <article class="service-card glow-card reveal reveal--delay-5" id="service-ai-visual">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M6 14a2 2 0 012-2h4l2-4h8l2 4h4a2 2 0 012 2v14a2 2 0 01-2 2H8a2 2 0 01-2-2V14z" stroke="currentColor" stroke-width="1.5"/>
+                <circle cx="20" cy="21" r="4" stroke="currentColor" stroke-width="1.5"/>
+                <circle cx="31" cy="14" r="2" fill="currentColor"/>
+              </svg>
+            </div>
+            <h3 class="service-card__title">AI Visual Production</h3>
+            <p class="service-card__body">Cinematic, hyper-realistic visual assets and campaign content generated through advanced AI production workflows via Antiphase Studios.</p>
+          </article>
+
+          <!-- Card 6 -->
+          <article class="service-card glow-card reveal reveal--delay-6" id="service-brand">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M8 32l6-6 4 4 8-10 6 8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M28 8l4 4-16 16H12v-4L28 8z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3 class="service-card__title">Brand &amp; Content Strategy</h3>
+            <p class="service-card__body">Brand identity systems, positioning strategy, social media management, and long-term content marketing frameworks for modern brands.</p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ═══════════════════════════════════════
+         DIGITAL INFRASTRUCTURE DETAIL
+    ═══════════════════════════════════════ -->
+    <section class="infrastructure section" aria-labelledby="infra-heading">
+      <div class="container">
+        <div class="infrastructure__inner">
+
+          <div class="infrastructure__text reveal reveal--from-left">
+            <span class="section-label">Digital Operations</span>
+            <h2 class="infrastructure__title" id="infra-heading">Systems That Scale With Your Business</h2>
+            <p class="infrastructure__body">
+              We design and implement digital infrastructure that transforms how your business operates, from customer-facing touchpoints to internal workflows.
+            </p>
+            <ul class="infrastructure__list" aria-label="Infrastructure services">
+              <li class="infrastructure__item">QR-based digital ecosystems</li>
+              <li class="infrastructure__item">POS and payment system integrations</li>
+              <li class="infrastructure__item">Booking and reservation systems</li>
+              <li class="infrastructure__item">Workflow automation systems</li>
+              <li class="infrastructure__item">Customer interaction platforms</li>
+            </ul>
+          </div>
+
+          <div class="infrastructure__visual reveal" aria-hidden="true">
+            <div class="infra-chip"><span class="infra-chip__dot"></span>QR Ecosystem</div>
+            <div class="infra-chip"><span class="infra-chip__dot"></span>Payment Integration</div>
+            <div class="infra-chip"><span class="infra-chip__dot"></span>Booking Engine</div>
+            <div class="infra-chip"><span class="infra-chip__dot"></span>Workflow Automation</div>
+            <div class="infra-chip"><span class="infra-chip__dot"></span>Customer Platform</div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ═══════════════════════════════════════
+         INDUSTRIES
+    ═══════════════════════════════════════ -->
+    <section class="industries section" aria-labelledby="industries-heading">
+      <div class="container">
+
+        <div class="section-header reveal">
+          <span class="section-label">Industries</span>
+          <h2 id="industries-heading">Built for Modern Businesses</h2>
+          <p>We work alongside a wide range of contemporary businesses, from early-stage startups to established enterprises.</p>
+        </div>
+
+        <div class="industries__tags reveal">
+          <span class="industry-tag"><span class="industry-tag__dot" aria-hidden="true"></span>Hospitality &amp; Tourism</span>
+          <span class="industry-tag"><span class="industry-tag__dot" aria-hidden="true"></span>Restaurants &amp; Cafés</span>
+          <span class="industry-tag"><span class="industry-tag__dot" aria-hidden="true"></span>Lifestyle Brands</span>
+          <span class="industry-tag"><span class="industry-tag__dot" aria-hidden="true"></span>Startups</span>
+          <span class="industry-tag"><span class="industry-tag__dot" aria-hidden="true"></span>E-commerce</span>
+          <span class="industry-tag"><span class="industry-tag__dot" aria-hidden="true"></span>Technology Companies</span>
+          <span class="industry-tag"><span class="industry-tag__dot" aria-hidden="true"></span>Digital Enterprises</span>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- ═══════════════════════════════════════
+         STUDIO TEASER
+    ═══════════════════════════════════════ -->
+    <section class="studio-teaser section" aria-labelledby="studio-teaser-heading">
+      <div class="container">
+        <div class="studio-teaser__card glow-card reveal">
+
+          <div class="studio-teaser__content">
+            <img src="antiphasestudio/studiologo.jpg" alt="Antiphase Studios" class="studio-teaser__logo">
+            <h2 class="studio-teaser__title" id="studio-teaser-heading">
+              Creative Intelligence.<br>Cinematic Precision.
+            </h2>
+            <p class="studio-teaser__body">
+              Through Antiphase Studios, we produce hyper-realistic AI-generated visuals, cinematic video campaigns, and complete brand identity systems. A creative division built for the visual demands of modern brands.
+            </p>
+            <a href="studio.html" class="btn btn--ghost-accent btn--lg" id="teaser-studio-btn">
+              Explore the Studio →
+            </a>
+          </div>
+
+          <div class="studio-teaser__cta-group" aria-hidden="true">
+            <!-- Decorative accent element -->
+            <div style="width:120px;height:120px;border-radius:50%;background:radial-gradient(circle,rgba(201,169,110,0.15),transparent 70%);"></div>
+          </div>
+
+        </div>
+  </main>
+
+
+  <!-- ═══════════════════════════════════════
+       FOOTER
+  ═══════════════════════════════════════ -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__inner">
+
+        <div class="footer__top">
+          <div class="footer__brand">
+            <img src="media/logo.PNG" alt="Antiphase Technologies">
+            <p class="footer__tagline">Engineering intelligence. Building what's next.</p>
+          </div>
+
+          <nav aria-label="Footer navigation">
+            <ul class="footer__links" role="list">
+              <li><a href="index.html" class="footer__link">Home</a></li>
+              <li><a href="studio.html" class="footer__link">Studio</a></li>
+              <li><a href="feedback.html" class="footer__link">Feedback</a></li>
+              <li><a href="contact.html" class="footer__link">Contact</a></li>
+              <li><a href="ai.html" class="footer__link">AI Assistant</a></li>
+            </ul>
+          </nav>
+        </div>
+
+        <div class="footer__bottom">
+          <p class="footer__copyright">© 2025 Antiphase Technologies. All rights reserved.</p>
+          <p class="footer__legal">Precision-built software for modern business.</p>
+        </div>
+
+      </div>
+    </div>
+  </footer>
+
+
+  <!-- Scripts -->
+  <script src="js/nav.js" defer></script>
+  <script src="js/animations.js" defer></script>
+
+</body>
+</html>

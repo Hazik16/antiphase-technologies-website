@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; media-src 'self'; connect-src 'self' https://formspree.io;">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Share your experience working with Antiphase Technologies. We value honest feedback, no fabricated testimonials, only real client experiences.">
+  <meta name="theme-color" content="#080808">
+
+  <title>Client Feedback | Antiphase Technologies</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/global.css?v=2">
+  <link rel="stylesheet" href="css/components.css?v=2">
+  <link rel="stylesheet" href="css/feedback.css">
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════
+       NAVIGATION
+  ═══════════════════════════════════════ -->
+  <nav class="nav" id="main-nav" role="navigation" aria-label="Main navigation">
+    <div class="nav__inner">
+
+      <a href="index.html" class="nav__logo" aria-label="Antiphase Technologies Home">
+        <div class="nav__logo-menu-icon" aria-hidden="true">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+        <img src="media/logo.PNG" alt="Antiphase Technologies">
+      </a>
+
+
+
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="nav__mobile-menu" id="mobile-menu" aria-hidden="true" role="dialog" aria-label="Mobile navigation">
+    <ul class="nav__mobile-links" role="list">
+      <li><a href="index.html" class="nav__mobile-link">Home</a></li>
+      <li><a href="studio.html" class="nav__mobile-link">Studio</a></li>
+      <li><a href="feedback.html" class="nav__mobile-link is-active">Feedback</a></li>
+      <li><a href="index.html#contact" class="nav__mobile-link">Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- Floating CTA -->
+  <a href="ai.html" class="floating-cta">
+    Talk to Antiphase AI <span aria-hidden="true">→</span>
+  </a>
+
+
+  <main>
+
+    <!-- ═══════════════════════════════════════
+         FEEDBACK HERO
+    ═══════════════════════════════════════ -->
+    <section class="feedback-hero" aria-labelledby="feedback-hero-heading">
+      <div class="container">
+        <div class="feedback-hero__inner">
+
+          <span class="section-label reveal">Client Feedback</span>
+
+          <h1 class="feedback-hero__headline reveal reveal--delay-1" id="feedback-hero-heading">
+            Your Experience Matters
+          </h1>
+
+          <p class="feedback-hero__subtext reveal reveal--delay-2">
+            We believe trust is earned through results, not manufactured through fabricated reviews. Share your genuine experience working with Antiphase Technologies.
+          </p>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ═══════════════════════════════════════
+         FEEDBACK LAYOUT
+    ═══════════════════════════════════════ -->
+    <section class="feedback-layout" aria-label="Feedback submission and display">
+      <div class="container">
+        <div class="feedback-layout__grid">
+
+
+          <!-- ─── LEFT: Submission Form ─── -->
+          <div class="feedback-form-panel reveal">
+
+            <h2 class="feedback-form-panel__title">Submit Your Review</h2>
+            <p class="feedback-form-panel__subtitle">
+              All fields marked with an asterisk are required. Your feedback will be reviewed before being displayed.
+            </p>
+
+            <!--
+              SETUP INSTRUCTION FOR DEVELOPER:
+              To enable form submissions, create a free account at https://formspree.io
+              and replace "YOUR_FORM_ID" in the action attribute with your actual form ID.
+              Example: action="https://formspree.io/f/xpznkbwq"
+            -->
+            <form
+              class="feedback-form"
+              id="feedback-form"
+              action="https://formspree.io/f/mvzjvpzo"
+              method="POST"
+              novalidate
+              aria-label="Feedback submission form"
+            >
+              <!-- Hidden field for Formspree -->
+              <input type="hidden" name="_subject" value="New Client Feedback | Antiphase Technologies">
+              <!-- Honeypot anti-spam -->
+              <input type="text" name="_gotcha" style="display:none">
+
+              <!-- Name + Company Row -->
+              <div class="feedback-form__row">
+                <div class="form-group">
+                  <label for="feedback-name" class="form-label">
+                    Full Name <span class="required" aria-label="required">*</span>
+                  </label>
+                  <input
+                    type="text"
+                    id="feedback-name"
+                    name="name"
+                    class="form-input"
+                    placeholder="Your name"
+                    required
+                    autocomplete="name"
+                    aria-required="true"
+                  >
+                  <span class="form-error" id="name-error" role="alert" aria-live="polite"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="feedback-company" class="form-label">
+                    Company <span class="form-hint" style="text-transform:none;letter-spacing:0;">(optional)</span>
+                  </label>
+                  <input
+                    type="text"
+                    id="feedback-company"
+                    name="company"
+                    class="form-input"
+                    placeholder="Your company"
+                    autocomplete="organization"
+                  >
+                </div>
+              </div>
+
+              <!-- Service Used -->
+              <div class="form-group">
+                <label for="feedback-service" class="form-label">
+                  Service Used <span class="required" aria-label="required">*</span>
+                </label>
+                <select
+                  id="feedback-service"
+                  name="service"
+                  class="form-select"
+                  required
+                  aria-required="true"
+                >
+                  <option value="" disabled selected>Select a service</option>
+                  <optgroup label="Technology">
+                    <option value="Custom AI Software">Custom AI Software</option>
+                    <option value="Web Application Development">Web Application Development</option>
+                    <option value="Mobile Application Development">Mobile Application Development</option>
+                    <option value="Business Automation">Business Automation</option>
+                    <option value="Digital Infrastructure">Digital Infrastructure</option>
+                  </optgroup>
+                  <optgroup label="Antiphase Studios">
+                    <option value="Brand Strategy & Identity">Brand Strategy &amp; Identity</option>
+                    <option value="Social Media Management">Social Media Management</option>
+                    <option value="AI Visual Production">AI Visual Production</option>
+                    <option value="Commercial Photography / Videography">Commercial Photography / Videography</option>
+                    <option value="Content Strategy & Marketing">Content Strategy &amp; Marketing</option>
+                  </optgroup>
+                  <option value="Multiple Services">Multiple Services</option>
+                </select>
+                <span class="form-error" id="service-error" role="alert" aria-live="polite"></span>
+              </div>
+
+              <!-- Rating -->
+              <div class="rating-group">
+                <p class="rating-group__label" id="rating-label">
+                  Overall Rating <span class="required" aria-label="required">*</span>
+                </p>
+                <div
+                  class="rating-group__stars"
+                  role="radiogroup"
+                  aria-labelledby="rating-label"
+                  aria-required="true"
+                  id="star-rating"
+                >
+                  <!-- Row-reverse so CSS :checked ~ label trick works properly -->
+                  <input type="radio" id="star-5" name="rating" value="5" required>
+                  <label for="star-5" title="5 stars, Outstanding" aria-label="5 stars">★</label>
+
+                  <input type="radio" id="star-4" name="rating" value="4">
+                  <label for="star-4" title="4 stars, Very Good" aria-label="4 stars">★</label>
+
+                  <input type="radio" id="star-3" name="rating" value="3">
+                  <label for="star-3" title="3 stars, Good" aria-label="3 stars">★</label>
+
+                  <input type="radio" id="star-2" name="rating" value="2">
+                  <label for="star-2" title="2 stars, Fair" aria-label="2 stars">★</label>
+
+                  <input type="radio" id="star-1" name="rating" value="1">
+                  <label for="star-1" title="1 star, Poor" aria-label="1 star">★</label>
+                </div>
+                <span class="form-error" id="rating-error" role="alert" aria-live="polite"></span>
+              </div>
+
+              <!-- Message -->
+              <div class="form-group">
+                <label for="feedback-message" class="form-label">
+                  Your Review <span class="required" aria-label="required">*</span>
+                </label>
+                <textarea
+                  id="feedback-message"
+                  name="message"
+                  class="form-textarea"
+                  placeholder="Share your honest experience working with us…"
+                  required
+                  aria-required="true"
+                  minlength="20"
+                  rows="5"
+                ></textarea>
+                <span class="form-hint">Minimum 20 characters. Be as specific as you'd like.</span>
+                <span class="form-error" id="message-error" role="alert" aria-live="polite"></span>
+              </div>
+
+              <!-- Submit -->
+              <button
+                type="submit"
+                class="btn btn--primary btn--lg feedback-submit"
+                id="feedback-submit-btn"
+              >
+                <span class="feedback-submit__spinner" aria-hidden="true"></span>
+                <span class="feedback-submit__text">Submit Feedback</span>
+              </button>
+
+            </form>
+
+            <!-- Success State (shown after submission) -->
+            <div class="feedback-success" id="feedback-success" role="status" aria-live="polite" aria-atomic="true">
+              <div class="feedback-success__icon" aria-hidden="true">✓</div>
+              <div>
+                <h3 class="feedback-success__title">Thank you for your feedback.</h3>
+                <p class="feedback-success__body">
+                  Your review has been received and will be displayed on this page after a brief review period. We genuinely appreciate you taking the time.
+                </p>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- ═══════════════════════════════════════
+       FOOTER
+  ═══════════════════════════════════════ -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__inner">
+
+        <div class="footer__top">
+          <div class="footer__brand">
+            <img src="media/logo.PNG" alt="Antiphase Technologies">
+            <p class="footer__tagline">Engineering intelligence. Building what's next.</p>
+          </div>
+
+          <nav aria-label="Footer navigation">
+            <ul class="footer__links" role="list">
+              <li><a href="index.html" class="footer__link">Home</a></li>
+              <li><a href="studio.html" class="footer__link">Studio</a></li>
+              <li><a href="feedback.html" class="footer__link">Feedback</a></li>
+              <li><a href="contact.html" class="footer__link">Contact</a></li>
+              <li><a href="ai.html" class="footer__link">AI Assistant</a></li>
+            </ul>
+          </nav>
+        </div>
+
+        <div class="footer__bottom">
+          <p class="footer__copyright">© 2025 Antiphase Technologies. All rights reserved.</p>
+          <p class="footer__legal">Precision-built software for modern business.</p>
+        </div>
+
+      </div>
+    </div>
+  </footer>
+
+
+  <!-- Scripts -->
+  <script src="js/nav.js" defer></script>
+  <script src="js/animations.js" defer></script>
+  <script src="js/feedback.js" defer></script>
+
+</body>
+</html>
