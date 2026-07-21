@@ -2,7 +2,8 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; media-src 'self'; connect-src 'self' https://formspree.io;">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; media-src 'self'; connect-src 'self' https://formspree.io; base-uri 'self'; form-action 'self' https://formspree.io; object-src 'none'; frame-ancestors 'none'; upgrade-insecure-requests; block-all-mixed-content;">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Antiphase Technologies | Custom AI-powered software, intelligent automation systems, and digital infrastructure for modern businesses ready to scale.">
   <meta name="theme-color" content="#000000">
@@ -50,7 +51,6 @@
   <div class="nav__mobile-menu" id="mobile-menu" aria-hidden="true" role="dialog" aria-label="Mobile navigation">
     <ul class="nav__mobile-links" role="list">
       <li><a href="index.html" class="nav__mobile-link is-active">Home</a></li>
-      <li><a href="studio.html" class="nav__mobile-link">Studio</a></li>
       <li><a href="feedback.html" class="nav__mobile-link">Feedback</a></li>
       <li><a href="contact.html" class="nav__mobile-link">Contact</a></li>
     </ul>
@@ -99,7 +99,6 @@
 
         <div class="hero__actions">
           <a href="#services" class="btn btn--primary btn--lg" id="hero-explore-btn">Explore Services</a>
-          <a href="studio.html" class="btn btn--ghost btn--lg" id="hero-studio-btn">Visit the Studio →</a>
         </div>
       </div>
 
@@ -184,7 +183,7 @@
               </svg>
             </div>
             <h3 class="service-card__title">Digital Infrastructure</h3>
-            <p class="service-card__body">QR-based digital ecosystems, POS and payment integrations, booking systems, and customer interaction platforms built for reliability.</p>
+            <p class="service-card__body">Scalable backend systems, distributed data pipelines, secure API gateways, and high-availability core services engineered for zero-downtime enterprise operations.</p>
           </article>
 
           <!-- Card 5 -->
@@ -196,8 +195,8 @@
                 <circle cx="31" cy="14" r="2" fill="currentColor"/>
               </svg>
             </div>
-            <h3 class="service-card__title">AI Visual Production</h3>
-            <p class="service-card__body">Cinematic, hyper-realistic visual assets and campaign content generated through advanced AI production workflows via Antiphase Studios.</p>
+            <h3 class="service-card__title">AI SaaS &amp; Enterprise Agents</h3>
+            <p class="service-card__body">Custom-built SaaS platforms and autonomous AI agents designed to scale enterprise operations and reduce manual overhead.</p>
           </article>
 
           <!-- Card 6 -->
@@ -208,8 +207,8 @@
                 <path d="M28 8l4 4-16 16H12v-4L28 8z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
               </svg>
             </div>
-            <h3 class="service-card__title">Brand &amp; Content Strategy</h3>
-            <p class="service-card__body">Brand identity systems, positioning strategy, social media management, and long-term content marketing frameworks for modern brands.</p>
+            <h3 class="service-card__title">Cloud Architecture</h3>
+            <p class="service-card__body">Scalable cloud-native infrastructure, serverless deployments, microservices architecture, and enterprise-grade security for modern applications.</p>
           </article>
 
         </div>
@@ -278,32 +277,6 @@
     </section>
 
 
-    <!-- ═══════════════════════════════════════
-         STUDIO TEASER
-    ═══════════════════════════════════════ -->
-    <section class="studio-teaser section" aria-labelledby="studio-teaser-heading">
-      <div class="container">
-        <div class="studio-teaser__card glow-card reveal">
-
-          <div class="studio-teaser__content">
-            <img src="antiphasestudio/studiologo.jpg" alt="Antiphase Studios" class="studio-teaser__logo">
-            <h2 class="studio-teaser__title" id="studio-teaser-heading">
-              Creative Intelligence.<br>Cinematic Precision.
-            </h2>
-            <p class="studio-teaser__body">
-              Through Antiphase Studios, we produce hyper-realistic AI-generated visuals, cinematic video campaigns, and complete brand identity systems. A creative division built for the visual demands of modern brands.
-            </p>
-            <a href="studio.html" class="btn btn--ghost-accent btn--lg" id="teaser-studio-btn">
-              Explore the Studio →
-            </a>
-          </div>
-
-          <div class="studio-teaser__cta-group" aria-hidden="true">
-            <!-- Decorative accent element -->
-            <div style="width:120px;height:120px;border-radius:50%;background:radial-gradient(circle,rgba(201,169,110,0.15),transparent 70%);"></div>
-          </div>
-
-        </div>
   </main>
 
 
@@ -323,7 +296,6 @@
           <nav aria-label="Footer navigation">
             <ul class="footer__links" role="list">
               <li><a href="index.html" class="footer__link">Home</a></li>
-              <li><a href="studio.html" class="footer__link">Studio</a></li>
               <li><a href="feedback.html" class="footer__link">Feedback</a></li>
               <li><a href="contact.html" class="footer__link">Contact</a></li>
               <li><a href="ai.html" class="footer__link">AI Assistant</a></li>

@@ -1,12 +1,10 @@
-# Antiphase Technologies & Antiphase Studios
+# Antiphase Technologies
 
-Welcome to the official repository for **Antiphase**, a dual-engine agency bridging the gap between state-of-the-art artificial intelligence engineering and premium creative production.
+Welcome to the official repository for **Antiphase Technologies**, an engineering firm focused on building state-of-the-art artificial intelligence software and scalable digital infrastructure.
 
 ## 🌐 Overview
 
-Antiphase is composed of two primary divisions:
-- **Antiphase Technologies:** Focused on building custom AI-powered software, intelligent business automation systems, and scalable digital infrastructure.
-- **Antiphase Studios:** Focused on brand strategy, social media management, AI visual production, and commercial media production.
+Antiphase Technologies focuses exclusively on custom AI-powered software, intelligent business automation systems, and scalable digital infrastructure.
 
 ## 🏗️ Architecture & Tech Stack
 
@@ -44,7 +42,6 @@ Since this is a static site with no build step or node dependencies, running it 
 
 ```text
 ├── index.html          # Main Landing Page
-├── studio.html         # Antiphase Studios Page
 ├── feedback.html       # Client Reviews & Testimonials
 ├── contact.html        # Lead Generation & Contact Form
 ├── ai.html             # AI Assistant Landing Page (Coming Soon)

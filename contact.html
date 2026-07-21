@@ -2,9 +2,10 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; media-src 'self'; connect-src 'self' https://formspree.io;">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; media-src 'self'; connect-src 'self' https://formspree.io; base-uri 'self'; form-action 'self' https://formspree.io; object-src 'none'; frame-ancestors 'none'; upgrade-insecure-requests; block-all-mixed-content;">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Contact Antiphase Technologies | Start a conversation about custom AI software, applications, or creative brand campaigns.">
+  <meta name="description" content="Contact Antiphase Technologies | Start a conversation about custom AI software, applications, or enterprise digital infrastructure.">
   <meta name="theme-color" content="#080808">
 
   <title>Contact Us | Antiphase Technologies</title>
@@ -45,7 +46,6 @@
   <div class="nav__mobile-menu" id="mobile-menu" aria-hidden="true" role="dialog" aria-label="Mobile navigation">
     <ul class="nav__mobile-links" role="list">
       <li><a href="index.html" class="nav__mobile-link">Home</a></li>
-      <li><a href="studio.html" class="nav__mobile-link">Studio</a></li>
       <li><a href="feedback.html" class="nav__mobile-link">Feedback</a></li>
       <li><a href="contact.html" class="nav__mobile-link is-active">Contact</a></li>
     </ul>
@@ -118,7 +118,7 @@
             aria-label="Contact message form"
           >
             <!-- Honeypot anti-spam -->
-            <input type="text" name="_gotcha" style="display:none">
+            <input type="text" name="_gotcha" class="u-hidden">
 
             <div class="feedback-form__row">
               <div class="form-group">
@@ -219,7 +219,6 @@
           <nav aria-label="Footer navigation">
             <ul class="footer__links" role="list">
               <li><a href="index.html" class="footer__link">Home</a></li>
-              <li><a href="studio.html" class="footer__link">Studio</a></li>
               <li><a href="feedback.html" class="footer__link">Feedback</a></li>
               <li><a href="contact.html" class="footer__link">Contact</a></li>
               <li><a href="ai.html" class="footer__link">AI Assistant</a></li>

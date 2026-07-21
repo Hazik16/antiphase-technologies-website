@@ -118,6 +118,11 @@
     submitBtn.classList.add('is-loading');
     submitBtn.disabled = true;
 
+    // Input Sanitization (Basic XSS Mitigation for receiver)
+    nameField.value = nameField.value.replace(/</g, "&lt;").replace(/>/g, "&gt;");
+    emailField.value = emailField.value.replace(/</g, "&lt;").replace(/>/g, "&gt;");
+    messageField.value = messageField.value.replace(/</g, "&lt;").replace(/>/g, "&gt;");
+
     const formData = new FormData(form);
 
     try {

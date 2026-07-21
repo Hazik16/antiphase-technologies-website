@@ -337,3 +337,19 @@ select {
                 transform 150ms var(--ease-out-expo);
   }
 }
+
+/* ────────────────────────────────────────
+   UTILITY CLASSES (For Strict CSP)
+──────────────────────────────────────── */
+.u-hidden {
+  display: none !important;
+}
+
+.u-spacer-42 {
+  width: 42px;
+}
+
+.u-text-normal {
+  text-transform: none !important;
+  letter-spacing: 0 !important;
+}

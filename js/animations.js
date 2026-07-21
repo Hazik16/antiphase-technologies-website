@@ -74,13 +74,14 @@
 
   prefetchLinks.forEach(function (link) {
     const href = link.getAttribute('href');
-    // Filter to local pages (index.html, studio.html, feedback.html, ai.html, or root '/')
+    // Filter to local pages
     const isLocal = href && (href.endsWith('.html') || href === '/' || href === 'index.html') && !href.startsWith('http') && !href.startsWith('#');
-    if (isLocal) {
+    
+    // Check for touch support to prevent the iOS double-tap bug
+    const isTouchDevice = 'ontouchstart' in window || navigator.maxTouchPoints > 0;
+    
+    if (isLocal && !isTouchDevice) {
       link.addEventListener('mouseenter', function () {
-        prefetch(href);
-      }, { once: true, passive: true });
-      link.addEventListener('touchstart', function () {
         prefetch(href);
       }, { once: true, passive: true });
     }

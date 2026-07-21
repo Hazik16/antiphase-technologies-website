@@ -2,7 +2,8 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; media-src 'self'; connect-src 'self' https://formspree.io;">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; media-src 'self'; connect-src 'self' https://formspree.io; base-uri 'self'; form-action 'self' https://formspree.io; object-src 'none'; frame-ancestors 'none'; upgrade-insecure-requests; block-all-mixed-content;">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Share your experience working with Antiphase Technologies. We value honest feedback, no fabricated testimonials, only real client experiences.">
   <meta name="theme-color" content="#080808">
@@ -45,7 +46,6 @@
   <div class="nav__mobile-menu" id="mobile-menu" aria-hidden="true" role="dialog" aria-label="Mobile navigation">
     <ul class="nav__mobile-links" role="list">
       <li><a href="index.html" class="nav__mobile-link">Home</a></li>
-      <li><a href="studio.html" class="nav__mobile-link">Studio</a></li>
       <li><a href="feedback.html" class="nav__mobile-link is-active">Feedback</a></li>
       <li><a href="index.html#contact" class="nav__mobile-link">Contact</a></li>
     </ul>
@@ -114,7 +114,7 @@
               <!-- Hidden field for Formspree -->
               <input type="hidden" name="_subject" value="New Client Feedback | Antiphase Technologies">
               <!-- Honeypot anti-spam -->
-              <input type="text" name="_gotcha" style="display:none">
+              <input type="text" name="_gotcha" class="u-hidden">
 
               <!-- Name + Company Row -->
               <div class="feedback-form__row">
@@ -137,7 +137,7 @@
 
                 <div class="form-group">
                   <label for="feedback-company" class="form-label">
-                    Company <span class="form-hint" style="text-transform:none;letter-spacing:0;">(optional)</span>
+                    Company <span class="form-hint u-text-normal">(optional)</span>
                   </label>
                   <input
                     type="text"
@@ -170,13 +170,7 @@
                     <option value="Business Automation">Business Automation</option>
                     <option value="Digital Infrastructure">Digital Infrastructure</option>
                   </optgroup>
-                  <optgroup label="Antiphase Studios">
-                    <option value="Brand Strategy & Identity">Brand Strategy &amp; Identity</option>
-                    <option value="Social Media Management">Social Media Management</option>
-                    <option value="AI Visual Production">AI Visual Production</option>
-                    <option value="Commercial Photography / Videography">Commercial Photography / Videography</option>
-                    <option value="Content Strategy & Marketing">Content Strategy &amp; Marketing</option>
-                  </optgroup>
+
                   <option value="Multiple Services">Multiple Services</option>
                 </select>
                 <span class="form-error" id="service-error" role="alert" aria-live="polite"></span>
@@ -279,7 +273,6 @@
           <nav aria-label="Footer navigation">
             <ul class="footer__links" role="list">
               <li><a href="index.html" class="footer__link">Home</a></li>
-              <li><a href="studio.html" class="footer__link">Studio</a></li>
               <li><a href="feedback.html" class="footer__link">Feedback</a></li>
               <li><a href="contact.html" class="footer__link">Contact</a></li>
               <li><a href="ai.html" class="footer__link">AI Assistant</a></li>

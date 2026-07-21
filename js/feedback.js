@@ -124,6 +124,15 @@
     submitBtn.classList.add('is-loading');
     submitBtn.disabled = true;
 
+    // Input Sanitization (Basic XSS Mitigation for receiver)
+    const companyField = document.getElementById('feedback-company');
+    const inputsToSanitize = [nameField, messageField, companyField];
+    inputsToSanitize.forEach(field => {
+      if (field && field.value) {
+        field.value = field.value.replace(/</g, "&lt;").replace(/>/g, "&gt;");
+      }
+    });
+
     const formData = new FormData(form);
 
     try {
