@@ -369,5 +369,27 @@
 @keyframes gentlePulse {
   0% { opacity: 0.6; transform: scale(0.95); }
   50% { opacity: 1; transform: scale(1.05); }
-  100% { opacity: 0.6; transform: scale(0.95); }
+}
+
+/* ════════════════════════════════════════
+   INTERACTION & CURSOR OVERRIDES
+════════════════════════════════════════ */
+/* 1. Override global.css custom cursor and restore default pointer behavior */
+html, body, .ai-page {
+  cursor: auto !important;
+}
+
+/* 2. Hide the custom cursor element entirely if it was created */
+.custom-cursor {
+  display: none !important;
+}
+
+/* 3. Ensure text inputs and textareas show the text selection I-beam */
+.ai-input-field, textarea, input {
+  cursor: text !important;
+}
+
+/* 4. Ensure buttons, links, and suggested prompts show the pointer hand */
+.ai-suggestion-btn, .ai-send-btn, button, a {
+  cursor: pointer !important;
 }

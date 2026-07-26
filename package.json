@@ -2,6 +2,7 @@
   "name": "antiphase-technologies-website",
   "version": "1.0.0",
   "private": true,
+  "type": "module",
   "description": "Antiphase Technologies — static website with RAG chatbot API",
   "scripts": {
     "typecheck": "tsc --noEmit"
