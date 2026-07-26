@@ -1,0 +1,15 @@
+{
+  "name": "antiphase-technologies-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Antiphase Technologies — static website with RAG chatbot API",
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "typescript": "^5.7.0",
+    "@vercel/node": "^5.1.0",
+    "@types/node": "^22.0.0"
+  }
+}

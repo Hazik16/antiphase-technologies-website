@@ -5,10 +5,10 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; media-src 'self'; connect-src 'self' https://formspree.io; base-uri 'self'; form-action 'self' https://formspree.io; object-src 'none'; frame-ancestors 'none'; upgrade-insecure-requests; block-all-mixed-content;">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Talk to Antiphase | An AI assistant that answers questions about Antiphase Technologies' services, capabilities, and expertise. Coming soon.">
+  <meta name="description" content="Talk to Antiphase | An AI assistant that answers questions about Antiphase Technologies' services, capabilities, and expertise.">
   <meta name="theme-color" content="#080808">
 
-  <title>Talk to Antiphase | AI Assistant (Coming Soon)</title>
+  <title>Talk to Antiphase | AI Assistant</title>
 
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -58,137 +58,77 @@
 
 
   <main class="ai-page">
-
-    <!-- ═══════════════════════════════════════
-         AI HERO
-    ═══════════════════════════════════════ -->
-    <section class="ai-hero" aria-labelledby="ai-hero-heading">
-      <div class="container ai-hero__inner">
-        <div class="ai-hero__content">
-
-          <!-- Animated Avatar -->
-          <div class="ai-avatar reveal" aria-hidden="true">
-            <svg class="ai-avatar__icon" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <circle cx="18" cy="18" r="10" stroke="currentColor" stroke-width="1.5"/>
-              <circle cx="18" cy="18" r="4" fill="currentColor" opacity="0.4"/>
-              <line x1="18" y1="4" x2="18" y2="8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
-              <line x1="18" y1="28" x2="18" y2="32" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
-              <line x1="4" y1="18" x2="8" y2="18" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
-              <line x1="28" y1="18" x2="32" y2="18" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
-            </svg>
-          </div>
-
-          <!-- Status Badge -->
-          <div class="ai-status-badge reveal reveal--delay-1" role="status" aria-label="Feature status: In development">
-            <span class="ai-status-badge__dot" aria-hidden="true"></span>
-            In Development
-          </div>
-
-          <h1 class="ai-hero__headline reveal reveal--delay-2" id="ai-hero-heading">
-            Talk to <em>Antiphase</em>
-          </h1>
-
-          <p class="ai-hero__subtext reveal reveal--delay-3">
-            We're building an AI assistant that answers questions about our services, expertise, and how we work, available directly from this page. In the meantime, reach out through our feedback form.
-          </p>
-
-          <!-- Mock Chat Preview -->
-          <div class="ai-preview reveal reveal--delay-4" aria-hidden="true" role="presentation">
-            <div class="ai-preview__header">
-              <div class="ai-preview__dots">
-                <span class="ai-preview__dot"></span>
-                <span class="ai-preview__dot"></span>
-                <span class="ai-preview__dot"></span>
-              </div>
-              <span class="ai-preview__title-bar">Antiphase AI · Preview</span>
-              <div class="u-spacer-42"></div>
+    <div class="ai-layout">
+      <!-- Chat Scroll Area -->
+      <div class="ai-chat-area" id="ai-chat-scroll" role="log" aria-live="polite">
+        <div class="ai-chat-content">
+          
+          <!-- Empty State -->
+          <div class="ai-empty-state" id="ai-empty-state">
+            <div class="ai-empty-state__avatar" aria-hidden="true">
+              <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="18" cy="18" r="12" stroke="currentColor" stroke-width="1.5"/>
+                <path d="M18 10v16M10 18h16" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                <circle cx="18" cy="18" r="4" fill="var(--color-accent)"/>
+              </svg>
             </div>
-            <div class="ai-preview__body" id="ai-chat-body">
-              <div class="ai-bubble ai-bubble--user">What services does Antiphase offer?</div>
-              <div class="ai-bubble ai-bubble--ai">Antiphase Technologies focuses exclusively on custom AI software, advanced web and mobile applications, scalable SaaS products, business automation systems, and state-of-the-art digital infrastructure.</div>
-            </div>
-            <div class="ai-preview__input">
-              <input
-                class="ai-preview__input-field"
-                type="text"
-                placeholder="Ask anything about Antiphase…"
-                disabled
-                aria-label="Chat input (disabled, feature coming soon)"
-                tabindex="-1"
-              >
-              <button class="ai-preview__send-btn" disabled aria-label="Send (disabled)" tabindex="-1">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-                  <path d="M22 2L11 13M22 2L15 22 11 13M11 13L2 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                </svg>
+            <h1 class="ai-empty-state__title">Antiphase AI</h1>
+            <p class="ai-empty-state__subtitle">Enterprise AI Assistant</p>
+            
+            <div class="ai-suggestions">
+              <button class="ai-suggestion-btn" data-prompt="What AI products do you build?">
+                <span class="ai-suggestion-btn__icon">✦</span>
+                <span class="ai-suggestion-btn__text">What AI products do you build?</span>
+              </button>
+              <button class="ai-suggestion-btn" data-prompt="What services does Antiphase Technologies offer?">
+                <span class="ai-suggestion-btn__icon">⚙</span>
+                <span class="ai-suggestion-btn__text">What services does Antiphase Technologies offer?</span>
+              </button>
+              <button class="ai-suggestion-btn" data-prompt="Explain your RAG expertise.">
+                <span class="ai-suggestion-btn__icon">⬡</span>
+                <span class="ai-suggestion-btn__text">Explain your RAG expertise.</span>
+              </button>
+              <button class="ai-suggestion-btn" data-prompt="What technologies do you specialise in?">
+                <span class="ai-suggestion-btn__icon">◈</span>
+                <span class="ai-suggestion-btn__text">What technologies do you specialise in?</span>
               </button>
             </div>
           </div>
 
-          <!-- CTA -->
-          <div class="ai-hero__actions reveal reveal--delay-5">
-            <a href="feedback.html" class="btn btn--primary btn--lg" id="ai-contact-btn">Get in Touch</a>
-            <a href="index.html" class="btn btn--ghost btn--lg" id="ai-home-btn">Back to Home</a>
+          <!-- Dynamic Chat Body -->
+          <div class="ai-chat-body" id="ai-chat-body">
+            <!-- Messages rendered by JS -->
           </div>
 
         </div>
       </div>
-    </section>
 
-    <!-- ═══════════════════════════════════════
-         WHAT IT WILL DO
-    ═══════════════════════════════════════ -->
-    <section class="ai-capabilities section" aria-labelledby="ai-capabilities-heading">
-      <div class="container">
-
-        <div class="section-header section-header--centered reveal">
-          <span class="section-label">Planned Capabilities</span>
-          <h2 id="ai-capabilities-heading">What the AI Assistant Will Do</h2>
-          <p>A preview of what you'll be able to ask when the feature goes live.</p>
+      <!-- Sticky Input Dock -->
+      <div class="ai-dock">
+        <div class="ai-dock__inner">
+          <div class="ai-input-wrapper">
+            <textarea
+              class="ai-input-field"
+              id="ai-input"
+              placeholder="Ask about our products, capabilities, and services..."
+              aria-label="Type your message"
+              rows="1"
+              autocomplete="off"
+              maxlength="2000"
+            ></textarea>
+            <button class="ai-send-btn" id="ai-send-btn" aria-label="Send message" disabled>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="12" y1="19" x2="12" y2="5"></line>
+                <polyline points="5 12 12 5 19 12"></polyline>
+              </svg>
+            </button>
+          </div>
+          <div class="ai-dock__footer">
+            Antiphase AI can make mistakes. Verify important information.
+          </div>
         </div>
-
-        <div class="ai-capabilities__grid">
-
-          <div class="ai-capability-card reveal reveal--delay-1">
-            <div class="ai-capability-card__icon" aria-hidden="true">⬡</div>
-            <h3 class="ai-capability-card__title">Services &amp; Expertise</h3>
-            <p class="ai-capability-card__body">Ask about our technology services, what we build, how we approach projects, and what industries we work with.</p>
-          </div>
-
-          <div class="ai-capability-card reveal reveal--delay-2">
-            <div class="ai-capability-card__icon" aria-hidden="true">◈</div>
-            <h3 class="ai-capability-card__title">SaaS &amp; Platforms</h3>
-            <p class="ai-capability-card__body">Get details on our software engineering capabilities: custom enterprise solutions, agentic workflows, and scalable digital architectures.</p>
-          </div>
-
-          <div class="ai-capability-card reveal reveal--delay-3">
-            <div class="ai-capability-card__icon" aria-hidden="true">◎</div>
-            <h3 class="ai-capability-card__title">Project Enquiries</h3>
-            <p class="ai-capability-card__body">Describe your needs and receive guidance on which Antiphase services are most relevant to your business goals.</p>
-          </div>
-
-          <div class="ai-capability-card reveal reveal--delay-4">
-            <div class="ai-capability-card__icon" aria-hidden="true">⚙</div>
-            <h3 class="ai-capability-card__title">Retrieval-Augmented Generation (RAG)</h3>
-            <p class="ai-capability-card__body">Discover how we build custom RAG pipelines to securely connect your enterprise data to state-of-the-art Large Language Models.</p>
-          </div>
-
-          <div class="ai-capability-card reveal reveal--delay-5">
-            <div class="ai-capability-card__icon" aria-hidden="true">◱</div>
-            <h3 class="ai-capability-card__title">AI Autonomous Agents</h3>
-            <p class="ai-capability-card__body">Learn about our autonomous agent swarms capable of executing multi-step business workflows and intelligent processes.</p>
-          </div>
-
-          <div class="ai-capability-card reveal reveal--delay-6">
-            <div class="ai-capability-card__icon" aria-hidden="true">▤</div>
-            <h3 class="ai-capability-card__title">Predictive &amp; Generative AI</h3>
-            <p class="ai-capability-card__body">Explore our capabilities in predictive analytics, computer vision, and multi-modal generative AI solutions tailored for scale.</p>
-          </div>
-
-        </div>
-
       </div>
-    </section>
-
+    </div>
   </main>
 
 
