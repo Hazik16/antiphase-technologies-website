@@ -35,12 +35,8 @@ export function retrieveRelevantChunks(
 ): RetrievedSource[] {
   const queryTokens = tokenize(query);
 
-  if (queryTokens.length === 0) {
-    return [];
-  }
-
   const scored: RetrievedSource[] = chunks.map((chunk) => {
-    const score = scoreChunk(queryTokens, chunk);
+    const score = scoreChunk(query, queryTokens, chunk);
     return { chunk, score };
   });
 
@@ -57,46 +53,64 @@ export function retrieveRelevantChunks(
  * - Term frequency: how many query tokens appear in the chunk.
  * - Section title bonus: extra weight if tokens appear in the section heading.
  * - Source title bonus: extra weight if tokens appear in the document title.
+ * - Exact match bonus: high weight if the raw query appears exactly.
  */
-function scoreChunk(queryTokens: string[], chunk: KnowledgeChunk): number {
+function scoreChunk(query: string, queryTokens: string[], chunk: KnowledgeChunk): number {
   const chunkTokens = tokenize(chunk.content);
   const sectionTokens = chunk.section ? tokenize(chunk.section) : [];
   const titleTokens = tokenize(chunk.sourceTitle);
 
-  if (chunkTokens.length === 0) return 0;
-
   let matchCount = 0;
   let titleBonus = 0;
   let sectionBonus = 0;
+  let exactMatchBonus = 0;
 
-  for (const qt of queryTokens) {
-    // Content match
-    if (chunkTokens.includes(qt)) {
-      matchCount++;
-    }
+  // Exact phrase match bonus for short conversational queries (e.g. "who are you")
+  const qLower = query.toLowerCase().trim();
+  if (qLower.length > 2) {
+    const chunkContentLower = chunk.content.toLowerCase();
+    const sourceTitleLower = chunk.sourceTitle.toLowerCase();
+    const sectionLower = (chunk.section || '').toLowerCase();
 
-    // Partial/substring content match for compound terms
-    if (chunkTokens.some((ct) => ct.includes(qt) || qt.includes(ct))) {
-      matchCount += 0.5;
-    }
+    if (chunkContentLower.includes(qLower)) exactMatchBonus += 0.5;
+    if (sourceTitleLower.includes(qLower)) exactMatchBonus += 0.8;
+    if (sectionLower.includes(qLower)) exactMatchBonus += 0.8;
+  }
 
-    // Section heading bonus
-    if (sectionTokens.includes(qt)) {
-      sectionBonus += 0.3;
-    }
+  // If no tokens to match and no exact match, score is 0
+  if (queryTokens.length === 0 && exactMatchBonus === 0) return 0;
 
-    // Document title bonus
-    if (titleTokens.includes(qt)) {
-      titleBonus += 0.2;
+  if (queryTokens.length > 0) {
+    for (const qt of queryTokens) {
+      // Content match
+      if (chunkTokens.includes(qt)) {
+        matchCount++;
+      }
+
+      // Partial/substring content match for compound terms
+      if (chunkTokens.some((ct) => ct.includes(qt) || qt.includes(ct))) {
+        matchCount += 0.5;
+      }
+
+      // Section heading bonus
+      if (sectionTokens.includes(qt)) {
+        sectionBonus += 0.3;
+      }
+
+      // Document title bonus
+      if (titleTokens.includes(qt)) {
+        titleBonus += 0.2;
+      }
     }
   }
 
-  // Normalize by query length
-  const baseScore = matchCount / queryTokens.length;
-  const bonuses = (titleBonus + sectionBonus) / queryTokens.length;
+  // Normalize by query length (or 1 if empty)
+  const tokenDivisor = queryTokens.length > 0 ? queryTokens.length : 1;
+  const baseScore = matchCount / tokenDivisor;
+  const bonuses = (titleBonus + sectionBonus) / tokenDivisor;
 
   // Clamp to 0–1
-  return Math.min(1, baseScore * 0.7 + bonuses * 0.3);
+  return Math.min(1, baseScore * 0.7 + bonuses * 0.3 + exactMatchBonus);
 }
 
 /**
